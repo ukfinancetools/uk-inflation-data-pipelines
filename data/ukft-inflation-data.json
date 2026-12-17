@@ -1,7 +1,7 @@
 {
   "_meta": {
     "description": "UKFT RCOL Layer 1 — Official UK inflation indices from ONS MM23 (headline + 12 COICOP division annual rates)",
-    "generated": "2026-11-19T05:18:11.284Z",
+    "generated": "2026-12-17T05:18:11.486Z",
     "source": "ONS MM23 via api.beta.ons.gov.uk",
     "licence": "Open Government Licence v3.0",
     "attribution": "Office for National Statistics"
@@ -2736,6 +2736,12 @@
         "date": "2026 OCT",
         "year": "2026",
         "month": "October",
+        "value": "3.6"
+      },
+      {
+        "date": "2026 NOV",
+        "year": "2026",
+        "month": "November",
         "value": "3.6"
       }
     ],
@@ -5693,6 +5699,12 @@
         "year": "2026",
         "month": "October",
         "value": "144.9"
+      },
+      {
+        "date": "2026 NOV",
+        "year": "2026",
+        "month": "November",
+        "value": "144.5"
       }
     ],
     "annual": [
@@ -8581,6 +8593,12 @@
         "year": "2026",
         "month": "October",
         "value": "3.7"
+      },
+      {
+        "date": "2026 NOV",
+        "year": "2026",
+        "month": "November",
+        "value": "3.6"
       }
     ],
     "annual": [
@@ -11537,6 +11555,12 @@
         "year": "2026",
         "month": "October",
         "value": "144.6"
+      },
+      {
+        "date": "2026 NOV",
+        "year": "2026",
+        "month": "November",
+        "value": "144.4"
       }
     ],
     "annual": [
@@ -14569,6 +14593,12 @@
         "year": "2026",
         "month": "October",
         "value": "424.5"
+      },
+      {
+        "date": "2026 NOV",
+        "year": "2026",
+        "month": "November",
+        "value": "423.8"
       }
     ],
     "annual": [
@@ -16552,6 +16582,10 @@
         {
           "date": "2026 OCT",
           "value": "0.9"
+        },
+        {
+          "date": "2026 NOV",
+          "value": "1.5"
         }
       ]
     },
@@ -18376,6 +18410,10 @@
         {
           "date": "2026 OCT",
           "value": "4.5"
+        },
+        {
+          "date": "2026 NOV",
+          "value": "5.3"
         }
       ]
     },
@@ -20200,6 +20238,10 @@
         {
           "date": "2026 OCT",
           "value": "-0.5"
+        },
+        {
+          "date": "2026 NOV",
+          "value": "0.7"
         }
       ]
     },
@@ -22023,6 +22065,10 @@
         },
         {
           "date": "2026 OCT",
+          "value": "5.3"
+        },
+        {
+          "date": "2026 NOV",
           "value": "5.3"
         }
       ]
@@ -23848,6 +23894,10 @@
         {
           "date": "2026 OCT",
           "value": "1.1"
+        },
+        {
+          "date": "2026 NOV",
+          "value": "1.2"
         }
       ]
     },
@@ -25672,6 +25722,10 @@
         {
           "date": "2026 OCT",
           "value": "3.6"
+        },
+        {
+          "date": "2026 NOV",
+          "value": "3.8"
         }
       ]
     },
@@ -27496,6 +27550,10 @@
         {
           "date": "2026 OCT",
           "value": "7.5"
+        },
+        {
+          "date": "2026 NOV",
+          "value": "6.4"
         }
       ]
     },
@@ -29320,6 +29378,10 @@
         {
           "date": "2026 OCT",
           "value": "5.8"
+        },
+        {
+          "date": "2026 NOV",
+          "value": "5.1"
         }
       ]
     },
@@ -31144,6 +31206,10 @@
         {
           "date": "2026 OCT",
           "value": "2.7"
+        },
+        {
+          "date": "2026 NOV",
+          "value": "2.1"
         }
       ]
     },
@@ -32967,6 +33033,10 @@
         },
         {
           "date": "2026 OCT",
+          "value": "3.9"
+        },
+        {
+          "date": "2026 NOV",
           "value": "3.9"
         }
       ]
@@ -34792,6 +34862,10 @@
         {
           "date": "2026 OCT",
           "value": "3.4"
+        },
+        {
+          "date": "2026 NOV",
+          "value": "3.6"
         }
       ]
     },
@@ -36616,6 +36690,10 @@
         {
           "date": "2026 OCT",
           "value": "3.2"
+        },
+        {
+          "date": "2026 NOV",
+          "value": "3.4"
         }
       ]
     }
